@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "chatbort-9995b",
+    "chatbot": "chatbot-2c117"
+  },
+  "targets": {},
+  "etags": {}
+}
